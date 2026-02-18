@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.3);
+}
+
+.logo {
+    color: #00ffff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ffff;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 12px 25px;
+    background: #00ffff;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+  <p>
+        Passionate developer with internship experience 
+        building responsive websites and Python-based applications.
+    </p>
+
+    <div class="buttons">
+        <a href="#" class="btn">View Projects</a>
+        <a href="#" class="btn-outline">Contact Me</a>
+    </div>
+
+    .about {
+    padding: 50px 30px;
+    background: #1e293b;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #00ffff;
+}
+
+.about-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about h3 {
+    margin-top: 20px;
+    color: #00ffff;
+}
+.contact {
+    padding: 80px 50px;
+    background: #0f172a;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #00ffff;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+.social-links a {
+    margin: 10px;
+    color: #00ffff;
+    text-decoration: none;
+}
+
+form {
+    margin-top: 30px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 12px 25px;
+    background: #00ffff;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
